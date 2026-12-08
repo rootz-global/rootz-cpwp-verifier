@@ -1,0 +1,23 @@
+{
+  "name": "rootz-cpwp-verifier",
+  "version": "0.1.0",
+  "description": "Checks whose key signed a CPWP manifest: bound to a Digital Name whose corporate root granted it, read on Ethereum. Origin and unaltered, never 'true'.",
+  "license": "MIT",
+  "author": "Rootz Corp.",
+  "type": "module",
+  "exports": {
+    ".": "./rootz/rootz-cpwp.js",
+    "./web-handler": "./server/web-handler.js",
+    "./filing": "./rootz/filing.js"
+  },
+  "bin": { "check-filing": "scripts/check-filing.mjs" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
